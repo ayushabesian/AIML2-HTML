@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>oyo room</title>
+    <title>Hotel Room Booking</title>
 </head>
 <body>
     <fieldset>
@@ -42,6 +42,7 @@
         <br><br>
         <input type="submit" value="Book Now">
         <input type="reset" value="Reset"><br><br>
+        
         </fieldset>
     
 </body>
